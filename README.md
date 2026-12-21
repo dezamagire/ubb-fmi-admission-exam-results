@@ -5,7 +5,7 @@
 **Turn the official PDF of admission exam results from Babeș-Bolyai University's<br>Faculty of Mathematics and Computer Science into statistics, rankings, charts and reports.**
 
 [![tests](https://github.com/dezamagire/ubb-fmi-admission-exam-results/actions/workflows/tests.yml/badge.svg)](https://github.com/dezamagire/ubb-fmi-admission-exam-results/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/deps-pypdf%20·%20numpy%20·%20matplotlib-informational)
 
@@ -34,7 +34,7 @@
 | 📝 **Reports & exports** | One command writes a Markdown report with every chart, plus CSV and JSON. Exported files can be loaded back in for analysis. |
 | 🔀 **Session comparison** | Compare two result files side by side, for example July against September. |
 | 🎯 **Discipline filter** | `-d info` or `-d mate` on any command. Case and diacritics are ignored. |
-| 🧪 **Tested** | 35 pytest tests, plus CI on Linux and Windows for Python 3.9, 3.11 and 3.13. |
+| 🧪 **Tested** | 35 pytest tests, plus CI on Linux and Windows for Python 3.10, 3.12 and 3.14. |
 
 ---
 
